@@ -1,0 +1,12 @@
+# Everything you need to run the notebooks locally.
+#   python -m venv .venv && source .venv/bin/activate
+#   pip install -r requirements.txt
+pyspark==4.0.3        # must be Spark 4.0.x (Scala 2.13) to match the connector
+jupyterlab>=4.0
+psycopg2-binary>=2.9  # quick verification queries against Postgres
+tpchgen-cli          # generates TPC-H data (deterministic, pure-Rust); used by notebook 01
+pandas>=2.0
+matplotlib>=3.7
+# Spark also needs a JDK 17 (or 21) on your PATH — `java -version` should say 17/21.
+# The PGStyx connector itself is pulled from Maven Central at runtime via
+# spark.jars.packages (see the notebooks) — nothing to install for it.

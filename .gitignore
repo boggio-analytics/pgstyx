@@ -1,0 +1,15 @@
+.venv/
+.env
+jars/
+# never commit connector jars (internal/unreleased builds) — pulled from Maven Central at runtime
+*-SNAPSHOT.jar
+pgstyx-spark4_*.jar
+data/
+__pycache__/
+.ipynb_checkpoints/
+spark-warehouse/
+metastore_db/
+derby.log
+/tmp-checkpoints/
+*.pyc
+.DS_Store
