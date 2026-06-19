@@ -1,6 +1,6 @@
 # PGStyx
 
-**An Apache Spark to PostgreSQL connector** for high-throughput, correctness-first data ingestion — upsert, schema evolution, rich-type fidelity, structured streaming, and exactly-once delivery.
+**Apache Spark to PostgreSQL connector** for high-throughput, correctness-first data ingestion — upsert, schema evolution, rich-type fidelity, structured streaming, and exactly-once delivery.
 
 > `com.pgstyx:pgstyx-spark4_2.13:1.0.1` · published to **Maven Central** · full docs at **[pgstyx.com](https://pgstyx.com)**
 
